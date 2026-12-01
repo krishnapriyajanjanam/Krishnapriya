@@ -182,13 +182,15 @@ section.block { padding-block: 104px 0; }
 .about-text p strong { color: var(--paper); font-weight: 600; }
 .about-text p.first::first-letter { float: left; font-family: var(--font-display); font-weight: 800; font-size: 64px; line-height: .9; margin: 6px 12px 0 0; color: var(--marker); }
 .ledger { min-width: 0; }
+.hook { font-size: 30px; line-height: 1.15; transform: rotate(-2deg); margin: 0 0 28px; color: var(--paper); }
+.hook span { display: block; color: var(--marker); }
 .ledger h3 { font-size: 15px; font-family: var(--font-body); font-weight: 600; color: var(--soft); letter-spacing: .02em; }
 .ledger ol { list-style: none; margin: 12px 0 0; padding: 0; border-top: 2px solid var(--paper); }
 .ledger li { display: grid; grid-template-columns: 1fr auto; gap: 2px 16px; padding: 16px 0; border-bottom: 1px solid var(--line); }
 .ledger li b { font-family: var(--font-display); font-size: 19px; }
 .ledger li time { font-size: 14px; color: var(--soft); font-variant-numeric: tabular-nums; white-space: nowrap; }
 .ledger li span { grid-column: 1 / -1; color: var(--soft); font-size: 15px; }
-.ledger li:first-child b::after { content: "now"; margin-left: 10px; font-family: var(--font-body); font-size: 12px; font-weight: 700; color: var(--dark); background: var(--mint); padding: 2px 8px; border-radius: 999px; vertical-align: 3px; }
+.ledger li:first-child b::after { content: "present"; margin-left: 10px; font-family: var(--font-body); font-size: 12px; font-weight: 700; color: var(--dark); background: var(--mint); padding: 2px 8px; border-radius: 999px; vertical-align: 3px; }
 .ts-memory { margin-top: 72px; display: grid; grid-template-columns: 260px 260px 1fr; gap: 28px; align-items: center; }
 .ts-memory .polaroid:nth-child(1) { transform: rotate(-4deg); }
 .ts-memory .polaroid:nth-child(2) { transform: rotate(3deg); }
@@ -370,7 +372,7 @@ footer .wrap { display: flex; justify-content: space-between; flex-wrap: wrap; g
         <details><summary>How do I ask for a referral?<span class="pm" aria-hidden="true"></span></summary><div class="ans">Keep it short and specific: who you are, the exact role and link, and why you fit. Attach your resume and thank them either way. Most people are happy to help if you make it easy for them.</div></details>
         <details><summary>What should a fresher's resume look like?<span class="pm" aria-hidden="true"></span></summary><div class="ans">One page. Put projects and internships first, and start each bullet with what you did and end it with the result. If you can't talk about something for two minutes, take it off.</div></details>
         <details><summary>How do I make my resume ATS friendly?<span class="pm" aria-hidden="true"></span></summary><div class="ans">Use a simple one-column layout with standard headings such as Education, Experience, Projects and Skills. Avoid tables, icons, photos and text inside images, because many ATS tools cannot read them. Use keywords from the job description wherever they truly apply to you, keep the file name clear, and send a PDF unless the company asks for a Word file.</div></details>
-        <details><summary>Should I always pick the highest-paying offer?<span class="pm" aria-hidden="true"></span></summary><div class="ans">Not always. Look at what you'll learn, the team and the work itself. I have chosen a better-fit role over a bigger offer, and it was the right call for my growth.</div></details>
+        <details><summary>Should I always pick the highest-paying offer?<span class="pm" aria-hidden="true"></span></summary><div class="ans">Not always. Look at what you'll learn, the team and the work itself. I recently turned down a 75 LPA offer because another role was a better fit for my growth. The biggest number is not always the best choice.</div></details>
       </div>
     </div>
   </section>
@@ -418,14 +420,15 @@ footer .wrap { display: flex; justify-content: space-between; flex-wrap: wrap; g
           <p class="first">I did my B.Tech in Computer Science at VVIT in Nambur, and like most students, I did not have a clear plan when I started. I just knew I wanted to build things and get better at it every year.</p>
           <p>In my second year I became a campus ambassador for Internshala. It was a small role, but it pushed me to talk to people and put myself out there. A few months later I joined HackerEarth as a Technical Content Engineer intern. When the six months ended they offered me a full time role, and I said no because I wanted to keep learning.</p>
           <p>That same year I ranked 102 in Google Kick Start. Then came Morgan Stanley, first as a summer analyst in 2022 and again as a spring analyst in 2023. Both years my photo showed up on their screens in Times Square, and honestly that still feels unreal.</p>
-          <p>Then I applied to BNY Code Divas. More than 30,000 people from across India took part, and I was one of the 50 selected. That is how I joined BNY after college. After that I spent two years at Flipkart building backend systems, and today I work at D. E. Shaw on backend, data and AI systems.</p>
+          <p>Then I applied to BNY Code Divas. More than 30,000 people from across India took part, and I was one of the 50 selected. That is how I joined BNY after college. After that I spent two years at Flipkart building backend systems, and today I work at D. E. Shaw on backend, data and AI systems. Recently I also turned down a 75 LPA offer, because the role I chose was a better fit for what I want to learn next.</p>
           <p>None of this happened in one go. Along the way I sat through more than 50 interviews and faced more than 150 rejections. I went through the interview process at Google, Amazon, Microsoft and many other companies. Some went well and many did not, but every one of them taught me something, and together they made me who I am today.</p>
           <p>There was a point when I thought about giving up. I will tell you that part of the story when we talk. That is also why I mentor now. If I can help you skip even a few of the mistakes I made, it is worth it.</p>
         </div>
         <div class="ledger">
+          <p class="hand hook">I said no to a 75 LPA offer. <span>Ask me why when we talk.</span></p>
           <h3>Where I've worked</h3>
           <ol>
-            <li><b>D. E. Shaw</b><time>2026 to present</time><span>Senior Software Engineer, AI and Backend</span></li>
+            <li><b>D. E. Shaw</b><time>2026</time><span>Senior Software Engineer, AI and Backend</span></li>
             <li><b>Flipkart</b><time>2024 to 2026</time><span>Software Development Engineer I</span></li>
             <li><b>BNY</b><time>2023 to 2024</time><span>Software Developer</span></li>
             <li><b>Morgan Stanley</b><time>2022 to 2023</time><span>Technology Analyst, summer and spring internships</span></li>
